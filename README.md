@@ -4,8 +4,6 @@ I'm interested in software development, programming and everything related to te
 
 I spend most of my time experimenting with different programming languages, working on projects and figuring out how things work. I like building things from scratch, trying out new ideas and improving my skills along the way.
 
-About me Interested in software development and computer science Working on personal projects and experiments Exploring different programming languages Learning new frameworks and technologies Interested in backend development, automation and scripting Always looking for something new to build Programming Languages
-
 Main languages:
 Python JavaScript TypeScript C C++ C# Java
 
